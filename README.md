@@ -80,7 +80,7 @@ This console application helps in generating **student results** and managing **
 
 - **Web Development**: HTML5, CSS3, JavaScript
 - **Backend Development**: Java, Python, Django(In Future)
-- **Others**: Node.js, Express.js, Firebase (will add in future)
+- **Others**: Node.js, Express.js, Supabase
 
 ---
 
