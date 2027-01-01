@@ -79,7 +79,7 @@ This console application helps in generating **student results** and managing **
 ## 🛠️ **Technologies & Tools I Use**
 
 - **Web Development**: HTML5, CSS3, JavaScript
-- **Backend Development**: Java, Python, Django(In Future)
+- **Backend Development**: Javascript, Python, Django(In Future)
 - **Others**: Node.js, Express.js, Supabase
 
 ---
