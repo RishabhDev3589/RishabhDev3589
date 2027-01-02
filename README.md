@@ -144,23 +144,15 @@ Defended a working prototype in a 7-minute Q&amp;A.<br>
 Judged on market validation, monetisation, scale and moat.</p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/awards/organizers-choice.jpg" alt="🏆 Organizers’ Choice Award" width="100%">
-<h3 align="center">🏆 Organizers’ Choice Award</h3>
-<p align="center"><b>Winter Online Hackathon ’26 · Hyper Learning Tech</b></p>
-<p align="center">Special recognition and cash prize among <b>200+ teams</b>.<br>
-Built an AI accessibility platform using a live camera feed.<br>
-Took away a lesson in designing for unreliable networks.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/awards/datathon.jpg" alt="🥈 2nd Place" width="100%">
+<img src="assets/awards/datathon.png" alt="🥈 2nd Place" width="100%">
 <h3 align="center">🥈 2nd Place</h3>
 <p align="center"><b>Datathon 2026 · OADS × GDG · Sept 2026</b></p>
 <p align="center">Turned raw spreadsheets into cleaned, analysed dashboards.<br>
 Correlation, clustering and outlier detection run <b>locally</b>.<br>
 No external AI API, so business data stays private.</p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/awards/hackverse.jpg" alt="🥉 3rd Place" width="100%">
 <h3 align="center">🥉 3rd Place</h3>
@@ -169,8 +161,6 @@ No external AI API, so business data stays private.</p>
 Detects missing, expired, mismatched and duplicate documents.<br>
 Designed views for both individuals and institutions.</p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="assets/awards/most-scalable.jpg" alt="📈 Most Scalable Solution" width="100%">
 <h3 align="center">📈 Most Scalable Solution</h3>
@@ -179,6 +169,8 @@ Designed views for both individuals and institutions.</p>
 AI call agent for appointments and voice-to-prescription.<br>
 Patient prioritisation and multilingual support.</p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/awards/best-innovation.jpg" alt="💡 Best Innovation Award" width="100%">
 <h3 align="center">💡 Best Innovation Award</h3>
@@ -187,8 +179,6 @@ Patient prioritisation and multilingual support.</p>
 Turns a raw startup idea into a structured roadmap.<br>
 Focused on execution clarity for early founders.</p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="assets/awards/special-innovation.jpg" alt="🧠 Special Innovation Winner" width="100%">
 <h3 align="center">🧠 Special Innovation Winner</h3>
@@ -197,6 +187,8 @@ Focused on execution clarity for early founders.</p>
 A smartphone-only digital health twin, built in 36 hours.<br>
 React Native, Flask, Firebase and Llama 3.3.</p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/awards/claude-impact-lab.jpg" alt="🏙️ Top 6 Finalist" width="100%">
 <h3 align="center">🏙️ Top 6 Finalist</h3>
@@ -204,6 +196,14 @@ React Native, Flask, Firebase and Llama 3.3.</p>
 <p align="center">Top 6 of <b>40+ teams</b> from Mumbai, Pune, Ahmedabad and beyond.<br>
 Shipped CivicOps Mumbai in a single day.<br>
 Co-presented the final pitch to the panel.</p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/awards/organizers-choice.png" alt="🏆 Organizers’ Choice Award" width="100%">
+<h3 align="center">🏆 Organizers’ Choice Award</h3>
+<p align="center"><b>Winter Online Hackathon ’26 · Hyper Learning Tech</b></p>
+<p align="center">Special recognition and cash prize among <b>200+ teams</b>.<br>
+Built an AI accessibility platform using a live camera feed.<br>
+Took away a lesson in designing for unreliable networks.</p>
 </td>
 </tr>
 </table>
