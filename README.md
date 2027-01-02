@@ -144,7 +144,7 @@ Defended a working prototype in a 7-minute Q&amp;A.<br>
 Judged on market validation, monetisation, scale and moat.</p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/awards/datathon.png" alt="🥈 2nd Place" width="100%">
+<img src="assets/awards/datathon.jpg" alt="🥈 2nd Place" width="100%">
 <h3 align="center">🥈 2nd Place</h3>
 <p align="center"><b>Datathon 2026 · OADS × GDG · Sept 2026</b></p>
 <p align="center">Turned raw spreadsheets into cleaned, analysed dashboards.<br>
@@ -198,7 +198,7 @@ Shipped CivicOps Mumbai in a single day.<br>
 Co-presented the final pitch to the panel.</p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/awards/organizers-choice.png" alt="🏆 Organizers’ Choice Award" width="100%">
+<img src="assets/awards/organizers-choice.jpg" alt="🏆 Organizers’ Choice Award" width="100%">
 <h3 align="center">🏆 Organizers’ Choice Award</h3>
 <p align="center"><b>Winter Online Hackathon ’26 · Hyper Learning Tech</b></p>
 <p align="center">Special recognition and cash prize among <b>200+ teams</b>.<br>
