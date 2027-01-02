@@ -22,7 +22,7 @@
 </p>
 </td>
 <td width="33%" align="center" valign="middle">
-<img src="https://github.com/RishabhDev3589.png?size=480" alt="Rishabh S. Jha" width="100%">
+<img src="assets/awards/RishabhDev.jpg?size=480" alt="Rishabh S. Jha" width="100%">
 </td>
 </tr>
 </table>
@@ -95,7 +95,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/projects/finai.jpg" alt="Financial AI Personal Assistant" width="100%">
+<img src="assets/projects/finai.png" alt="Financial AI Personal Assistant" width="100%">
 <h3>Financial AI Personal Assistant</h3>
 <p><b>Mumbai Hack · on-ground build</b></p>
 <p>A personal finance workspace that puts daily money decisions in one dashboard.</p>
