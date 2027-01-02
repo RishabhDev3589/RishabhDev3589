@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="67%" valign="middle">
-<h1>Rishabh S. Jha</h1>
+<h1>Rishabh Shatrughn Jha</h1>
 <h3>Full-Stack Developer building AI-powered products<br>MERN · Next.js · TypeScript</h3>
 <p><b>6× Hackathon Award Winner · 15+ Grand Finales · Builder and Pitcher</b></p>
 <p>I take a problem from a raw idea to a working product, then stand up and defend it. My motto: <i>think innovatively, build scalable and impactful products.</i></p>
